@@ -1,0 +1,5 @@
+modelo-int4/
+.venv/
+__pycache__/
+auditoria.jsonl
+.env

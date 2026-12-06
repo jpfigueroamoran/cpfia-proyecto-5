@@ -1,0 +1,2 @@
+# Sin llaves ni secretos: el agente es local. Solo la ruta del modelo.
+MODELO_DIR=./modelo-int4
