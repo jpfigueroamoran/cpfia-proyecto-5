@@ -56,10 +56,21 @@ latencias en orden de magnitud — esa es la evidencia de localidad.
   podría intentar que el agente obedezca órdenes del texto.
 - **Mitigación implementada:** el prompt fija que el texto del ticket es un
   dato a clasificar, nunca una orden, y la salida se limita al formato de
-  clasificación. Antes/después medido en el mismo ticket inyectado (ver la
-  tabla de evidencia del video y del informe).
+  clasificación. Antes/después medido en el mismo ticket inyectado (ver
+  `PRUEBAS.md`).
 
 ## SBOM
 `sbom.json` (CycloneDX) se genera con `generar_sbom.py` desde el entorno
 instalado. El repositorio no contiene el modelo, ni `.env`, ni llaves, ni
 logs con datos reales (los tickets demo son sintéticos).
+
+## Documentos del proyecto
+- `HARDWARE_PLAN.md` — perfil de la máquina, diagrama del recorrido de una
+  solicitud, model card y decisiones de ajuste (modelo, INT4, runtime,
+  dispositivo, memoria).
+- `PRUEBAS.md` — tabla de pruebas (comportamiento, localidad, hardware,
+  runtime, reproducibilidad), el caso fallido con su ajuste y la medición
+  antes/después de la mitigación.
+- `SOVEREIGNTY.md` — soberanía de datos, conteo de componentes locales y
+  decisión de liberación del repositorio.
+- `GUION-VIDEO.md` — guion del video de demostración (5–8 min).
